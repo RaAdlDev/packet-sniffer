@@ -1,1 +1,3 @@
 Tool in process ...
+
+Setup: you will need to have installed a windows packet capture for layer 2 devices, for example: npcap
